@@ -17,10 +17,10 @@
     <div class="wrap intro">
       <p class="hi">hi, i'm</p>
       <h1>khushi</h1>
-      <p class="lead">Statistics &amp; Data Science at UCLA. I build products, from AI planning agents to a marketplace for rural artisans.</p>
+      <p class="lead">I study Statistics &amp; Data Science at UCLA. At AWS, I owned requirements for an AI planning agent that saved 72 minutes per planner per day. I also founded Project Karigar, a marketplace that reached $90K in GMV in seven months.</p>
       <p class="actions">
         <a class="btn solid" href="resume.pdf">View resume</a>
-        <a class="btn" href="mailto:khushitekriwal@ucla.edu">Email me</a>
+        <a class="btn" href="#projects">View projects</a>
         <a class="btn" href="https://www.linkedin.com/in/khushi-tekriwal/">LinkedIn</a>
       </p>
     </div>
@@ -75,7 +75,13 @@
 <circle cx="640" cy="350" r="6"/><circle cx="988" cy="350" r="6"/>
 <text x="843" y="458" class="name">AWS Cloud Club</text><text x="843" y="477" class="date">Jan 2026 to now</text></g>
 </svg></div>
-        <p class="hint">Select an experience on the timeline to open its card.</p>
+        <p class="hint">Select an experience to read more.</p>
+        <ul class="experience-shortcuts" aria-label="Internship experience">
+          <li><button type="button" data-experience="aws" aria-haspopup="dialog"><strong>AWS</strong><span>Technical Program Manager Intern</span></button></li>
+          <li><button type="button" data-experience="jbl" aria-haspopup="dialog"><strong>JBL</strong><span>Product Strategy Intern</span></button></li>
+          <li><button type="button" data-experience="emami" aria-haspopup="dialog"><strong>Emami</strong><span>Product Management Intern</span></button></li>
+          <li><button type="button" data-experience="ey" aria-haspopup="dialog"><strong>EY</strong><span>Management Consulting Intern</span></button></li>
+        </ul>
         <div id="details">
 <div class="detail intern" id="d-ey"><h3>EY</h3><p class="role">Management Consulting Intern, Kolkata, Jul to Sep 2024</p><p>Recommended retail operations and inventory changes that cut costs 10%, and wrote 10+ executive summaries.</p><template id="resume-ey"><div class="experience-entry"><p class="experience-role">Management Consulting Intern</p><p class="experience-meta">Jul 2024 – Sep 2024 · Kolkata, India</p><ul class="experience-bullets"><li>Partnered with Associates to analyze 10 years of data, identifying 3 growth drivers behind <strong>$150M</strong> acquisitions and <strong>15%</strong> share</li><li>Optimized retail operations and inventory, recommending changes that cut costs <strong>10%</strong> and improved reporting processes</li><li>Developed <strong>10+</strong> executive summaries for ongoing client projects, distilling key metrics to accelerate leadership decisions</li></ul></div></template></div>
 <div class="detail intern" id="d-emami"><h3>Emami</h3><p class="role">Product Management Intern, Dubai, Jun to Aug 2025</p><p>Mapped cohorts of 45K users in SQL and Tableau, and helped launch the AutoRefill reorder feature.</p><template id="resume-emami"><div class="experience-entry"><p class="experience-role">Product Management Intern</p><p class="experience-meta">Jun 2025 – Aug 2025 · Dubai, UAE</p><ul class="experience-bullets"><li>Mapped customer cohorts of 45K users in SQL and Tableau to identify retention gaps and define subscription model roadmap</li><li>Defined product messaging and launch plan for AutoRefill, a smart reorder + wallet checkout feature; collaborated with engineering and marketing to drive adoption, achieving <strong>$80K</strong> ARR and <strong>24%</strong> retention in 3 months</li><li>Optimized reorder trigger logic for AutoRefill, reducing reorder latency by <strong>37%</strong> and doubling customer engagement</li></ul></div></template></div>
@@ -106,10 +112,11 @@
           <p class="project-category">Founder · Marketplace</p>
           <h3>Project Karigar</h3>
           <p>Built a marketplace connecting rural artisans to global buyers, with tools for vendor onboarding, inventory sync, and payments.</p>
+          <button type="button" class="project-text-action" data-project="karigar" aria-haspopup="dialog">Read the Karigar case study ↗</button>
         </div>
         <p class="venture-result"><strong>$90K</strong><span>GMV in seven months</span></p>
       </article>
-      <div class="project-grid" style="margin-bottom: 32px">
+      <div class="snap-feature">
         <article class="project-card project-spotify">
           <div class="project-cover"><span>Screenshot → Calendar</span></div>
           <div class="project-copy">
@@ -117,7 +124,10 @@
             <h3>Snap2GCal</h3>
             <p>Turns screenshots and PDFs of flyers, emails, and messages into editable Google Calendar event drafts.</p>
             <ul class="project-tags" aria-label="Methods and tools"><li>React</li><li>AWS Lambda</li><li>Amazon Bedrock</li></ul>
-            <button type="button" data-project="snap2gcal" aria-haspopup="dialog" aria-label="View Snap2GCal case study">Case study <span aria-hidden="true">↗</span></button>
+            <div class="snap-actions">
+              <a href="https://youtu.be/VrpN6ZTQbY4">Watch demo ↗</a>
+              <button type="button" data-project="snap2gcal" aria-haspopup="dialog" aria-label="View Snap2GCal case study">Case study <span aria-hidden="true">↗</span></button>
+            </div>
           </div>
         </article>
       </div>
@@ -138,52 +148,37 @@
           <div class="project-copy">
             <p class="project-category">Public policy</p>
             <h3>Search disparities in LAPD stops</h3>
-            <p>Analyzed how adjusted LAPD search odds varied by perceived race and stop reason in 2020.</p>
+            <p>In 2020 traffic stops, Black people had 3.40 times the adjusted odds of a recorded search compared with White people stopped for the same reason.</p>
             <ul class="project-tags" aria-label="Methods and tools"><li>Logistic regression</li><li>Observational analysis</li></ul>
             <button type="button" data-project="lapd" aria-haspopup="dialog" aria-label="View Search disparities in LAPD stops case study">Case study <span aria-hidden="true">↗</span></button>
           </div>
         </article>
-        <article class="project-card project-spotify">
-          <div class="project-cover"><span>0.01 MSE</span></div>
-          <div class="project-copy">
-            <p class="project-category">Machine learning · Music</p>
-            <h3>Predicting Spotify track energy</h3>
-            <p>Used audio features like tempo and valence to predict how energetic a song feels.</p>
-            <ul class="project-tags" aria-label="Methods and tools"><li>TensorFlow</li><li>Regression</li><li>Audio features</li></ul>
-            <button type="button" data-project="spotify" aria-haspopup="dialog" aria-label="View Predicting Spotify track energy case study">Case study <span aria-hidden="true">↗</span></button>
-          </div>
-        </article>
-        <article class="project-card project-concrete">
-          <div class="project-cover"><span>1,030 samples</span></div>
-          <div class="project-copy">
-            <p class="project-category">Regression</p>
-            <h3>Predicting concrete strength</h3>
-            <p>Modeled how mix ingredients and curing age relate to concrete compressive strength.</p>
-            <ul class="project-tags" aria-label="Methods and tools"><li>R</li><li>Multiple regression</li><li>Model diagnostics</li></ul>
-            <button type="button" data-project="concrete" aria-haspopup="dialog" aria-label="View Predicting concrete strength case study">Case study <span aria-hidden="true">↗</span></button>
-          </div>
-        </article>
-        <article class="project-card project-skin">
-          <div class="project-cover"><span>Ridge regression</span></div>
-          <div class="project-copy">
-            <p class="project-category">Machine learning · Classification</p>
-            <h3>Classifying skin lesion records</h3>
-            <p>Compared regularized and tree-based models on a tabular skin lesion classification task.</p>
-            <ul class="project-tags" aria-label="Methods and tools"><li>Ridge regularization</li><li>Cross-validation</li></ul>
-            <button type="button" data-project="skin" aria-haspopup="dialog" aria-label="View Classifying skin lesion records case study">Case study <span aria-hidden="true">↗</span></button>
-          </div>
-        </article>
-        <article class="project-card project-amazon">
-          <div class="project-cover"><span>~5,000 accounts</span></div>
-          <div class="project-copy">
-            <p class="project-category">Machine learning · Regression</p>
-            <h3>Estimating household size from purchases</h3>
-            <p>Tested how well Amazon purchase histories could predict household size.</p>
-            <ul class="project-tags" aria-label="Methods and tools"><li>XGBoost</li><li>Feature engineering</li><li>Model evaluation</li></ul>
-            <button type="button" data-project="amazon" aria-haspopup="dialog" aria-label="View Estimating household size from purchases case study">Case study <span aria-hidden="true">↗</span></button>
-          </div>
-        </article>
       </div>
+      <details class="more-research">
+        <summary>More data science projects</summary>
+        <ul>
+          <li><button type="button" data-project="spotify" aria-haspopup="dialog">Predicting Spotify track energy ↗</button></li>
+          <li><button type="button" data-project="concrete" aria-haspopup="dialog">Predicting concrete strength ↗</button></li>
+          <li><button type="button" data-project="skin" aria-haspopup="dialog">Classifying skin lesion records ↗</button></li>
+          <li><button type="button" data-project="amazon" aria-haspopup="dialog">Estimating household size from purchases ↗</button></li>
+        </ul>
+      </details>
+      <dialog class="project-dialog" id="project-karigar" aria-labelledby="project-title-karigar">
+        <form method="dialog" class="project-dialog-bar">
+          <p class="project-category">Founder · Marketplace</p>
+          <button type="submit" aria-label="Close case study" autofocus>×</button>
+        </form>
+        <div class="project-dialog-content">
+          <h3 id="project-title-karigar">Project Karigar</h3>
+          <p class="project-question">How could rural artisans sell to global buyers through one marketplace?</p>
+          <div class="project-highlight"><strong>$90K</strong><span>GMV and 20% margins within seven months of launch</span></div>
+          <dl class="project-notes">
+            <dt>My role</dt><dd>I defined the marketplace MVP and launch roadmap, then built vendor onboarding, inventory sync, and the payment API.</dd>
+            <dt>What changed</dt><dd>Seller activation time fell 45% and the active catalog tripled. I also mapped and redesigned the checkout funnel in Figma with engineering. Cart abandonment fell 26% and conversion rose 18%.</dd>
+            <dt>Reach</dt><dd>The marketplace connected more than 600 rural artisans to global buyers.</dd>
+          </dl>
+        </div>
+      </dialog>
       <dialog class="project-dialog" id="project-snap2gcal" aria-labelledby="project-title-snap2gcal">
         <form method="dialog" class="project-dialog-bar">
           <p class="project-category">AI app · Personal productivity</p>
@@ -192,6 +187,7 @@
         <div class="project-dialog-content">
           <h3 id="project-title-snap2gcal">Snap2GCal</h3>
           <p class="project-question">How quickly can an event flyer become a calendar entry?</p>
+          <p><a class="btn" href="https://youtu.be/VrpN6ZTQbY4">Watch the demo ↗</a></p>
           <dl class="project-notes">
             <dt>Approach</dt><dd>A React app accepts screenshots and PDFs. An AWS Lambda backend uses Amazon Bedrock to extract the title, date, time, location, and notes.</dd>
             <dt>Result</dt><dd>Users review and edit the extracted details, then open a prefilled Google Calendar event and save it to their calendar.</dd>
@@ -220,6 +216,7 @@
           <div class="project-links">
             <a href="https://github.com/VLee9124/math168-flight/blob/main/Paper/FAACore30Analysispreprint.pdf">Read preprint ↗</a>
             <a href="https://github.com/VLee9124/math168-flight">View repository ↗</a>
+            <a href="https://github.com/VLee9124/math168-flight/blob/main/centrality_comparison.png">View centrality comparison ↗</a>
           </div>
         </div>
       </dialog>
@@ -375,26 +372,28 @@
     const experienceDialog = document.getElementById('experience-dialog');
     let experienceTrigger;
 
-    function openExperience(arc) {
-      const id = arc.dataset.id;
+    function openExperience(id, trigger) {
       const details = document.getElementById('d-' + id);
       pick(id);
       experienceDialog.querySelector('#experience-title').textContent = details.querySelector('h3').textContent;
       const entry = document.getElementById('resume-' + id);
       experienceDialog.querySelector('.experience-body').replaceChildren(entry.content.cloneNode(true));
-      experienceTrigger = arc;
+      experienceTrigger = trigger;
       experienceDialog.showModal();
     }
 
     experienceDialog.addEventListener('close', () => experienceTrigger?.focus());
     arcs.forEach(arc => {
       arc.setAttribute('aria-haspopup', 'dialog');
-      arc.addEventListener('click', () => openExperience(arc));
+      arc.addEventListener('click', () => openExperience(arc.dataset.id, arc));
       arc.addEventListener('keydown', event => {
         if (event.repeat || (event.key !== 'Enter' && event.key !== ' ')) return;
         event.preventDefault();
-        openExperience(arc);
+        openExperience(arc.dataset.id, arc);
       });
+    });
+    document.querySelectorAll('[data-experience]').forEach(button => {
+      button.addEventListener('click', () => openExperience(button.dataset.experience, button));
     });
     document.documentElement.classList.add('js');
     pick('aws');
