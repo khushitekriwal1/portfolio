@@ -340,7 +340,40 @@
           <div class="vlabel right"><h3>Project Karigar</h3><p class="meta">May 2024 to Mar 2026</p><p>Founder and Product Manager<br>600+ rural artisans</p></div>
         </div>
       </div>
-      <p class="tools"><b>Tools I use:</b> SQL, Python, Java, C++, R, Power BI, AWS, Figma, Jira</p>
+      <div class="skill-panel" aria-labelledby="skills-heading">
+        <h3 id="skills-heading">Skills &amp; tools</h3>
+        <div class="skill-filters" role="group" aria-label="Filter skills" hidden>
+          <button type="button" data-skill-filter="all" aria-pressed="true" aria-controls="skill-list">All</button>
+          <button type="button" data-skill-filter="technical" aria-pressed="false" aria-controls="skill-list">Technical</button>
+          <button type="button" data-skill-filter="product" aria-pressed="false" aria-controls="skill-list">Product</button>
+        </div>
+        <ul class="skill-list" id="skill-list">
+          <li data-skill="technical">SQL</li>
+          <li data-skill="technical">Python</li>
+          <li data-skill="technical">NumPy</li>
+          <li data-skill="technical">Pandas</li>
+          <li data-skill="technical">Java</li>
+          <li data-skill="technical">C++</li>
+          <li data-skill="technical">RStudio</li>
+          <li data-skill="technical">Power BI</li>
+          <li data-skill="technical">AWS</li>
+          <li data-skill="technical">Lambda</li>
+          <li data-skill="technical">Bedrock</li>
+          <li data-skill="technical">Nova</li>
+          <li data-skill="technical">Kiro</li>
+          <li data-skill="technical">QuickSight</li>
+          <li data-skill="product">AI Product Strategy</li>
+          <li data-skill="product">PRDs</li>
+          <li data-skill="product">Product Roadmaps</li>
+          <li data-skill="product">Funnel Analysis</li>
+          <li data-skill="product">A/B Test</li>
+          <li data-skill="product">UX/UI</li>
+          <li data-skill="product">Prioritization</li>
+          <li data-skill="product">Agile</li>
+          <li data-skill="product">Jira</li>
+          <li data-skill="product">Figma</li>
+        </ul>
+      </div>
     </section>
   </main>
 
@@ -360,6 +393,20 @@
       const dialog = document.getElementById('project-' + button.dataset.project);
       button.addEventListener('click', () => dialog.showModal());
       dialog.addEventListener('close', () => button.focus());
+    });
+
+    const skillFilters = document.querySelector('.skill-filters');
+    const skillButtons = skillFilters.querySelectorAll('button');
+    const skillItems = document.querySelectorAll('#skill-list [data-skill]');
+    skillFilters.hidden = false;
+    skillButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.skillFilter;
+        skillButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        skillItems.forEach(skill => {
+          skill.hidden = filter !== 'all' && skill.dataset.skill !== filter;
+        });
+      });
     });
 
     const arcs = document.querySelectorAll('.arc');
