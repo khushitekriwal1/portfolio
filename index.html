@@ -109,6 +109,18 @@
         </div>
         <p class="venture-result"><strong>$90K</strong><span>GMV in seven months</span></p>
       </article>
+      <div class="project-grid" style="margin-bottom: 32px">
+        <article class="project-card project-spotify">
+          <div class="project-cover"><span>Screenshot → Calendar</span></div>
+          <div class="project-copy">
+            <p class="project-category">AI app · Personal productivity</p>
+            <h3>Snap2GCal</h3>
+            <p>Turns screenshots and PDFs of flyers, emails, and messages into editable Google Calendar event drafts.</p>
+            <ul class="project-tags" aria-label="Methods and tools"><li>React</li><li>AWS Lambda</li><li>Amazon Bedrock</li></ul>
+            <button type="button" data-project="snap2gcal" aria-haspopup="dialog" aria-label="View Snap2GCal case study">Case study <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+      </div>
       <h3 class="project-subheading">Data science projects</h3>
       <div class="project-grid">
         <article class="project-card project-flight">
@@ -172,6 +184,21 @@
           </div>
         </article>
       </div>
+      <dialog class="project-dialog" id="project-snap2gcal" aria-labelledby="project-title-snap2gcal">
+        <form method="dialog" class="project-dialog-bar">
+          <p class="project-category">AI app · Personal productivity</p>
+          <button type="submit" aria-label="Close case study" autofocus>×</button>
+        </form>
+        <div class="project-dialog-content">
+          <h3 id="project-title-snap2gcal">Snap2GCal</h3>
+          <p class="project-question">How quickly can an event flyer become a calendar entry?</p>
+          <dl class="project-notes">
+            <dt>Approach</dt><dd>A React app accepts screenshots and PDFs. An AWS Lambda backend uses Amazon Bedrock to extract the title, date, time, location, and notes.</dd>
+            <dt>Result</dt><dd>Users review and edit the extracted details, then open a prefilled Google Calendar event and save it to their calendar.</dd>
+          </dl>
+          <ul class="project-tags" aria-label="Methods and tools"><li>React</li><li>Vite</li><li>AWS Lambda</li><li>Amazon Bedrock</li><li>Amazon S3</li></ul>
+        </div>
+      </dialog>
       <dialog class="project-dialog" id="project-flight" aria-labelledby="project-title-flight">
         <form method="dialog" class="project-dialog-bar">
           <p class="project-category">Network science</p>
